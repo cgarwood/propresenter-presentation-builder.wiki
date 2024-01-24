@@ -1,0 +1,3 @@
+ProPresenter Presentation Builder was created to simplify the process of creating sermon slides. You create a template presentation in ProPresenter with some specially labeled slides, and then create a simple outline in ProPresenter Presentation Builder. We then use that outline to automatically generate slides to match the template.
+
+The templates can contain media, macros, and other assorted cues.
