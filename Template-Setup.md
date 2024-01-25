@@ -2,7 +2,7 @@ The template presentation requires slides with specific labels, and certain slid
 
 Slide labels should match the section headers below. For example, a Verse slide should have the label "Verse" and two textboxes. One textbox should be named "Verse" or "Text" and the second textbox should be named "Caption" or "Reference"
 
-Text elements *must* contain the text `[TEXT]`. We will replace `[TEXT]` with the content from the outline when generating the presentation.
+Set the font, size, color, etc of the text and insert `[TEXT]` where you want the generated content to be inserted.
 
 # Title
 |Possible Element Names   |Description   |
