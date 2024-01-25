@@ -27,3 +27,15 @@ Set the font, size, color, etc of the text and insert `[TEXT]` where you want th
 
 # Blank
 Blank slides have no special requirements for slide elements, and will be copied as-is.
+
+# Callouts
+3 callouts or main points with a title and a description
+
+|Possible Element Names   |Description   |
+|---|---|
+|Title 1, Topic 1|Callout 1 Title |
+|Text 1, Content 1, Description 1|Callout 1 details |
+|Title 2, Topic 2|Callout 2 Title |
+|Text 2, Content 2, Description 2|Callout 2 details |
+|Title 3, Topic 3|Callout 3 Title |
+|Text 3, Content 3, Description 3|Callout 3 details |
